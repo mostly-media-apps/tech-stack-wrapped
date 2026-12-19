@@ -1,0 +1,74 @@
+{
+  "title": "2026",
+  "subtitle": "Apps, AI models, and the stack behind the year",
+  "machine": "Framework 13 · Ubuntu",
+  "date_range": "Jan 1 to Dec 31",
+  "header_tag": "2026 Tech Stack Wrapped",
+  "theme": "dark",
+  "icon_style": "linux",
+  "credit": "github.com/mostly-media-apps/tech-stack-wrapped",
+  "formats": ["png"],
+  "output_dir": "output",
+  "output_basename": "sample-linux-wrapped",
+  "apps": {
+    "subtitle": "Active non-game time",
+    "date_range": "Jan 1 to Dec 31, 2026",
+    "total_hours": 892.4,
+    "total_apps": 54,
+    "footnote": "Excludes games & window managers",
+    "items": [
+      { "name": "Neovim", "hours": 264.2 },
+      { "name": "Firefox", "hours": 178.6 },
+      { "name": "VS Code", "hours": 142.0 },
+      { "name": "Docker", "hours": 96.4 },
+      { "name": "Blender", "hours": 68.5 },
+      { "name": "GIMP", "hours": 48.2 },
+      { "name": "Thunderbird", "hours": 41.0 },
+      { "name": "Slack", "hours": 31.5 },
+      { "name": "Spotify", "hours": 22.0 }
+    ]
+  },
+  "models": {
+    "subtitle": "Local AI sessions",
+    "date_range": "Jan 1 to Dec 31, 2026",
+    "total_tokens": 3420000000,
+    "total_models": 7,
+    "items": [
+      { "name": "Claude Sonnet 5.5", "provider": "Anthropic", "tokens": 1420000000 },
+      { "name": "GPT-5.3 Codex", "provider": "OpenAI", "tokens": 940000000 },
+      { "name": "DeepSeek R1", "provider": "DeepSeek", "tokens": 560000000 },
+      { "name": "Gemini 3 Pro", "provider": "Google", "tokens": 320000000 },
+      { "name": "Claude Opus 5.5", "provider": "Anthropic", "tokens": 180000000 }
+    ]
+  },
+  "spend": {
+    "period_label": "in 2026",
+    "footnote": "3.42B tokens · local logs",
+    "providers": [
+      { "name": "Claude", "provider": "Anthropic", "plan": "Pro · 12 mo", "paid_usd": 240, "api_usd": 1420 },
+      { "name": "ChatGPT", "provider": "OpenAI", "plan": "Plus · 12 mo", "paid_usd": 240, "api_usd": 940 },
+      { "name": "Gemini", "provider": "Google", "plan": "AI Pro · 3 mo", "paid_usd": 60, "api_usd": 320 }
+    ]
+  },
+  "showcase": {
+    "title": "Utilities, new & rising",
+    "count_note": "8 tools beyond your top 10",
+    "utilities_header_note": "5 tools · 5 open source",
+    "utilities": [
+      { "name": "PostgreSQL", "role": "Local dev databases", "open_source": true },
+      { "name": "Redis", "role": "In-memory cache", "open_source": true },
+      { "name": "Bitwarden", "role": "Password vault", "open_source": true },
+      { "name": "Tailscale", "role": "Mesh VPN", "open_source": true },
+      { "name": "Kubernetes", "role": "Local k8s clusters", "open_source": true }
+    ],
+    "new_apps_note": "2 additions · Q4",
+    "new_apps": [
+      { "name": "Brave", "date": "Oct 18", "role": "Secondary test browser", "meta": "open source" },
+      { "name": "Supabase", "date": "Nov 9", "role": "Local Postgres stack", "meta": "open source" }
+    ],
+    "rising_note": "1 heading into 2027",
+    "rising": [
+      { "name": "Emacs", "role": "Org-mode & notes", "stat": "Daily driver", "date": "Dec", "accent": true }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "notes": "Public list API rates in USD per 1,000,000 tokens. Edit or override in wrapped-config.json if your provider rates differ.",
+  "models": {
+    "claude-opus-5-5": { "display": "Claude Opus 5.5", "provider": "Anthropic", "input": 5.0, "output": 25.0, "cache_read": 0.5, "cache_write": 6.25 },
+    "claude-opus-5": { "display": "Claude Opus 5", "provider": "Anthropic", "input": 5.0, "output": 25.0, "cache_read": 0.5, "cache_write": 6.25 },
+    "claude-opus-4-8": { "display": "Claude Opus 4.8", "provider": "Anthropic", "input": 5.0, "output": 25.0, "cache_read": 0.5, "cache_write": 6.25 },
+    "claude-opus-4-6": { "display": "Claude Opus 4.6", "provider": "Anthropic", "input": 5.0, "output": 25.0, "cache_read": 0.5, "cache_write": 6.25 },
+    "claude-opus-4-5": { "display": "Claude Opus 4.5", "provider": "Anthropic", "input": 5.0, "output": 25.0, "cache_read": 0.5, "cache_write": 6.25 },
+    "claude-opus-4": { "display": "Claude Opus 4", "provider": "Anthropic", "input": 15.0, "output": 75.0, "cache_read": 1.5, "cache_write": 18.75 },
+    "claude-sonnet-5-5": { "display": "Claude Sonnet 5.5", "provider": "Anthropic", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "claude-sonnet-5": { "display": "Claude Sonnet 5", "provider": "Anthropic", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "claude-sonnet-4-6": { "display": "Claude Sonnet 4.6", "provider": "Anthropic", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "claude-sonnet-4-5": { "display": "Claude Sonnet 4.5", "provider": "Anthropic", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "claude-sonnet-4": { "display": "Claude Sonnet 4", "provider": "Anthropic", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "claude-haiku-4-5": { "display": "Claude Haiku 4.5", "provider": "Anthropic", "input": 0.8, "output": 4.0, "cache_read": 0.08, "cache_write": 1.0 },
+    "claude-haiku-3-5": { "display": "Claude Haiku 3.5", "provider": "Anthropic", "input": 0.8, "output": 4.0, "cache_read": 0.08, "cache_write": 1.0 },
+
+    "gpt-5.4": { "display": "GPT-5.4", "provider": "OpenAI", "input": 2.5, "output": 10.0, "cache_read": 0.25, "cache_write": 0.0 },
+    "gpt-5.3-codex": { "display": "GPT-5.3 Codex", "provider": "OpenAI", "input": 2.0, "output": 8.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "gpt-5.2-codex": { "display": "GPT-5.2 Codex", "provider": "OpenAI", "input": 1.75, "output": 7.0, "cache_read": 0.175, "cache_write": 0.0 },
+    "gpt-5-codex": { "display": "GPT-5 Codex", "provider": "OpenAI", "input": 1.5, "output": 6.0, "cache_read": 0.15, "cache_write": 0.0 },
+    "gpt-5": { "display": "GPT-5", "provider": "OpenAI", "input": 2.0, "output": 8.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "o3": { "display": "o3", "provider": "OpenAI", "input": 2.0, "output": 8.0, "cache_read": 0.5, "cache_write": 0.0 },
+    "o4-mini": { "display": "o4-mini", "provider": "OpenAI", "input": 1.1, "output": 4.4, "cache_read": 0.275, "cache_write": 0.0 },
+
+    "gemini-3-pro": { "display": "Gemini 3 Pro", "provider": "Google", "input": 2.0, "output": 12.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "gemini-2.5-pro": { "display": "Gemini 2.5 Pro", "provider": "Google", "input": 1.25, "output": 10.0, "cache_read": 0.31, "cache_write": 0.0 },
+    "gemini-2.5-flash": { "display": "Gemini 2.5 Flash", "provider": "Google", "input": 0.3, "output": 2.5, "cache_read": 0.075, "cache_write": 0.0 },
+
+    "grok-4.7-build": { "display": "Grok 4.7 Build", "provider": "xAI", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 0.0 },
+    "grok-4.7-build-fast": { "display": "Grok 4.7 Build Fast", "provider": "xAI", "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 0.0 },
+    "grok-4.6-build": { "display": "Grok 4.6 Build", "provider": "xAI", "input": 2.0, "output": 10.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "grok-code-fast-1": { "display": "Grok Code Fast", "provider": "xAI", "input": 0.2, "output": 1.5, "cache_read": 0.02, "cache_write": 0.0 },
+
+    "deepseek-v4.1-flash": { "display": "DeepSeek V4.1 Flash", "provider": "DeepSeek", "input": 0.14, "output": 0.28, "cache_read": 0.014, "cache_write": 0.0 },
+    "deepseek-r1": { "display": "DeepSeek R1", "provider": "DeepSeek", "input": 0.55, "output": 2.19, "cache_read": 0.14, "cache_write": 0.0 },
+    "kimi-k3.1-pro": { "display": "Kimi K3.1 Pro", "provider": "Moonshot", "input": 0.6, "output": 2.5, "cache_read": 0.15, "cache_write": 0.0 }
+  },
+  "provider_fallbacks": {
+    "Anthropic": { "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 3.75 },
+    "OpenAI": { "input": 2.0, "output": 8.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "Google": { "input": 2.0, "output": 12.0, "cache_read": 0.2, "cache_write": 0.0 },
+    "xAI": { "input": 3.0, "output": 15.0, "cache_read": 0.3, "cache_write": 0.0 },
+    "DeepSeek": { "input": 0.27, "output": 1.1, "cache_read": 0.07, "cache_write": 0.0 },
+    "OpenCode": { "input": 0.5, "output": 2.0, "cache_read": 0.05, "cache_write": 0.0 },
+    "Other": { "input": 1.0, "output": 4.0, "cache_read": 0.1, "cache_write": 0.0 }
+  },
+  "common_plans": {
+    "Claude": [
+      { "label": "Claude Pro", "monthly_usd": 20 },
+      { "label": "Claude Max 5x", "monthly_usd": 100 },
+      { "label": "Claude Max 20x", "monthly_usd": 200 },
+      { "label": "Claude Team Standard", "monthly_usd": 30 },
+      { "label": "Claude Team Premium", "monthly_usd": 125 }
+    ],
+    "ChatGPT": [
+      { "label": "ChatGPT Plus", "monthly_usd": 20 },
+      { "label": "ChatGPT Pro", "monthly_usd": 200 },
+      { "label": "ChatGPT Business", "monthly_usd": 25 }
+    ],
+    "Gemini": [
+      { "label": "Google AI Pro", "monthly_usd": 20 },
+      { "label": "Google AI Ultra", "monthly_usd": 200 }
+    ],
+    "Grok": [
+      { "label": "SuperGrok Lite", "monthly_usd": 8 },
+      { "label": "SuperGrok", "monthly_usd": 30 },
+      { "label": "SuperGrok Heavy", "monthly_usd": 300 }
+    ],
+    "OpenCode": [
+      { "label": "OpenCode Go", "monthly_usd": 10 }
+    ],
+    "Cursor": [
+      { "label": "Cursor Pro", "monthly_usd": 20 },
+      { "label": "Cursor Ultra", "monthly_usd": 200 }
+    ]
+  }
+}

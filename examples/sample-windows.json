@@ -1,0 +1,74 @@
+{
+  "title": "2026",
+  "subtitle": "Apps, AI models, and the stack behind the year",
+  "machine": "Windows 11 · WSL2",
+  "date_range": "Jan 1 to Dec 31",
+  "header_tag": "2026 Tech Stack Wrapped",
+  "theme": "dark",
+  "icon_style": "windows",
+  "credit": "github.com/mostly-media-apps/tech-stack-wrapped",
+  "formats": ["png"],
+  "output_dir": "output",
+  "output_basename": "sample-windows-wrapped",
+  "apps": {
+    "subtitle": "Active non-game time",
+    "date_range": "Jan 1 to Dec 31, 2026",
+    "total_hours": 946.0,
+    "total_apps": 61,
+    "footnote": "Excludes games & system processes",
+    "items": [
+      { "name": "VS Code", "hours": 286.4 },
+      { "name": "Chrome", "hours": 194.2 },
+      { "name": "PowerShell", "hours": 128.6 },
+      { "name": "Docker", "hours": 84.0 },
+      { "name": "Discord", "hours": 72.5 },
+      { "name": "Notion", "hours": 64.2 },
+      { "name": "Figma", "hours": 51.8 },
+      { "name": "Microsoft Edge", "hours": 36.3 },
+      { "name": "Spotify", "hours": 28.0 }
+    ]
+  },
+  "models": {
+    "subtitle": "Local AI sessions",
+    "date_range": "Jan 1 to Dec 31, 2026",
+    "total_tokens": 3180000000,
+    "total_models": 8,
+    "items": [
+      { "name": "GPT-5.3 Codex", "provider": "OpenAI", "tokens": 1380000000 },
+      { "name": "Claude Sonnet 5.5", "provider": "Anthropic", "tokens": 980000000 },
+      { "name": "Gemini 3 Pro", "provider": "Google", "tokens": 420000000 },
+      { "name": "Claude Opus 5.5", "provider": "Anthropic", "tokens": 260000000 },
+      { "name": "o4-mini", "provider": "OpenAI", "tokens": 140000000 }
+    ]
+  },
+  "spend": {
+    "period_label": "in 2026",
+    "footnote": "3.18B tokens · local logs",
+    "providers": [
+      { "name": "ChatGPT", "provider": "OpenAI", "plan": "Plus · 12 mo", "paid_usd": 240, "api_usd": 1340 },
+      { "name": "Claude", "provider": "Anthropic", "plan": "Team Standard · 10 mo", "paid_usd": 300, "api_usd": 1180 },
+      { "name": "Gemini", "provider": "Google", "plan": "AI Pro · 3 mo", "paid_usd": 60, "api_usd": 300 }
+    ]
+  },
+  "showcase": {
+    "title": "Utilities, new & rising",
+    "count_note": "8 tools beyond your top 10",
+    "utilities_header_note": "4 tools · 2 open source",
+    "utilities": [
+      { "name": "1Password", "role": "Password manager", "open_source": false },
+      { "name": "Postman", "role": "API testing client", "open_source": false },
+      { "name": "PostgreSQL", "role": "Local dev databases", "open_source": true },
+      { "name": "Tailscale", "role": "Mesh VPN", "open_source": true }
+    ],
+    "new_apps_note": "2 additions · Q4",
+    "new_apps": [
+      { "name": "DataGrip", "date": "Oct 22", "role": "SQL & schema IDE", "meta": "JetBrains" },
+      { "name": "Supabase", "date": "Dec 3", "role": "Local Postgres stack", "meta": "open source" }
+    ],
+    "rising_note": "2 heading into 2027",
+    "rising": [
+      { "name": "Linear", "role": "Issue tracker", "stat": "Daily driver", "date": "Dec", "accent": true },
+      { "name": "Kubernetes", "role": "Local k8s clusters", "stat": "Rising fast", "date": "Dec" }
+    ]
+  }
+}

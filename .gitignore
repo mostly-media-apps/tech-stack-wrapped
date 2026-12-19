@@ -1,0 +1,12 @@
+# Never commit personal scan data, configs, or rendered media
+wrapped-scan.json
+wrapped-config.json
+output/
+*.mp4
+*.gif
+*.png
+__pycache__/
+*.pyc
+.DS_Store
+!examples/**
+!assets/**
